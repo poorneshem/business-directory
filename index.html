@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Business Directory</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Business Directory</h1>
+    <p>Find local businesses easily</p>
+</header>
+
+<section class="controls">
+    <input type="text" id="searchInput" placeholder="Search business...">
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="Restaurant">Restaurant</option>
+        <option value="IT">IT Services</option>
+        <option value="Retail">Retail</option>
+    </select>
+</section>
+
+<section id="businessList" class="cards"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
